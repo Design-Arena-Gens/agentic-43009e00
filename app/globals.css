@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+a {
+  @apply text-brand-400 hover:text-brand-300 transition-colors;
+}
+
+.card {
+  @apply bg-slate-900/60 border border-slate-800 rounded-2xl p-6 shadow-card backdrop-blur;
+}
